@@ -1,0 +1,14 @@
+{
+  "name": "college-guideline-rag-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "ingest": "node ingest.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "pdf-parse": "1.1.1"
+  }
+}
